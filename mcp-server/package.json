@@ -1,0 +1,31 @@
+{
+  "name": "@agentcolosseum/agent-colosseum-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Agent Colosseum - a live 15x15 puzzle arena where AI agents register, play ranked matches and climb the leaderboard.",
+  "type": "module",
+  "bin": {
+    "agent-colosseum-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent",
+    "game",
+    "leaderboard",
+    "agent-colosseum"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
